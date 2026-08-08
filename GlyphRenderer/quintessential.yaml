@@ -1,0 +1,7 @@
+﻿Name: Glyph Renderer
+Version: 0.0.1
+Desc: Draws every part to a texture.
+DLL: "GlyphRenderer.dll"
+Dependencies:
+- Name: Quintessential
+  Version: 0.6.0
